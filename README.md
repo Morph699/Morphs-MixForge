@@ -1,3 +1,5 @@
+<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/e9455612-c72e-4f34-8811-7ec1d04457ef" />
+
 Morphs MixForge Studio (v1.6)
 
 High-Performance Mobile DJ Workstation, Live Sampler & Ambient Audio Lab
