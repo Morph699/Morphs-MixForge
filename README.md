@@ -1,4 +1,4 @@
-<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/e9455612-c72e-4f34-8811-7ec1d04457ef" />
+<img width="896" height="442" alt="image" src="https://github.com/user-attachments/assets/3193da1f-c5cf-4783-8e8a-c18fd8bda874" />
 
 Morphs MixForge Studio (v1.6)
 
